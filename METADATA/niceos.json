@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:libfuse:sshfs:*:*:*:*:*:*:*:*",
+      "reason": "github libfuse/sshfs"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:sshfs:sshfs:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "fuse-devel",
+      "glib-devel",
+      "meson",
+      "openssh"
+    ],
+    "Requires": [
+      "fuse",
+      "glib",
+      "openssh"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/sshfs@3.7.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a7f9b99fdce896e012904b3dcc8d327b0b42d48f307ace16d077bba77e6c91d2",
+  "metadata_format": 2,
+  "package_dir": "sshfs",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/sshfs.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "sshfs-3.7.5.tar.xz",
+        "gost12": "9b740ce4f716ae6bcb6b25d3b609889142d2192ced13b78c3bdfa19fc999f0ab",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "sshfs-3.7.5.tar.xz",
+        "remote_url": "https://github.com/libfuse/sshfs/releases/download/sshfs-3.7.5/sshfs-3.7.5.tar.xz",
+        "sha256": "0e45db63c2d00919db3174134fa234c6e0682d6fe573c46312d1d53d1d61a8bb",
+        "size": 51604,
+        "token": "https://github.com/libfuse/sshfs/releases/download/sshfs-3.7.5/sshfs-3.7.5.tar.xz",
+        "wanted": "sshfs-3.7.5.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.7.5-1",
+    "gost12": "9a28d82e58da756ed8aa693ec2d5ab955fd487d02daf9c22bfe0d646cc2ea12d",
+    "license": "GPL-2.0-only",
+    "name_tag": "sshfs",
+    "preprocessed_sha256": "153905e99d2cd7f1cf8f74d288c42fce1706e32e1f8085ccf6787f654550abc2",
+    "release": "1",
+    "sha256": "ca7638baf095bab7ab41bde2fea2e51a4e1467599c28fe1ef91d72252819cae8",
+    "summary": "Filesystem for mounting remote filesystems over SSH",
+    "url": "https://github.com/libfuse/sshfs",
+    "version": "3.7.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "libfuse/sshfs"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

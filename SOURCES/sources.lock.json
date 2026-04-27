@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "sshfs-3.7.5.tar.xz",
+      "gost12": "9b740ce4f716ae6bcb6b25d3b609889142d2192ced13b78c3bdfa19fc999f0ab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sshfs-3.7.5.tar.xz",
+      "remote_url": "https://github.com/libfuse/sshfs/releases/download/sshfs-3.7.5/sshfs-3.7.5.tar.xz",
+      "sha256": "0e45db63c2d00919db3174134fa234c6e0682d6fe573c46312d1d53d1d61a8bb",
+      "size": 51604,
+      "token": "https://github.com/libfuse/sshfs/releases/download/sshfs-3.7.5/sshfs-3.7.5.tar.xz",
+      "wanted": "sshfs-3.7.5.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "sshfs",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.7.5-1",
+    "name": "sshfs",
+    "release": "1",
+    "version": "3.7.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "sshfs.spec",
+    "gost12": "9a28d82e58da756ed8aa693ec2d5ab955fd487d02daf9c22bfe0d646cc2ea12d",
+    "preprocessed_sha256": "153905e99d2cd7f1cf8f74d288c42fce1706e32e1f8085ccf6787f654550abc2",
+    "sha256": "ca7638baf095bab7ab41bde2fea2e51a4e1467599c28fe1ef91d72252819cae8"
+  }
+}

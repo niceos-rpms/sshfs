@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/libfuse/sshfs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "sshfs",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sshfs"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.7.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca7638baf095bab7ab41bde2fea2e51a4e1467599c28fe1ef91d72252819cae8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a7f9b99fdce896e012904b3dcc8d327b0b42d48f307ace16d077bba77e6c91d2"
+        }
+      ],
+      "purl": "pkg:rpm/sshfs@3.7.5-1",
+      "type": "library",
+      "version": "3.7.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0e45db63c2d00919db3174134fa234c6e0682d6fe573c46312d1d53d1d61a8bb"
+        }
+      ],
+      "name": "sshfs-3.7.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/libfuse/sshfs/releases/download/sshfs-3.7.5/sshfs-3.7.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sshfs-3.7.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/libfuse/sshfs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "sshfs",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sshfs"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.7.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca7638baf095bab7ab41bde2fea2e51a4e1467599c28fe1ef91d72252819cae8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a7f9b99fdce896e012904b3dcc8d327b0b42d48f307ace16d077bba77e6c91d2"
+        }
+      ],
+      "purl": "pkg:rpm/sshfs@3.7.5-1",
+      "type": "library",
+      "version": "3.7.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
